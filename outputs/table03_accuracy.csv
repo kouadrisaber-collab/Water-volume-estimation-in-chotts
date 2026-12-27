@@ -1,0 +1,11 @@
+scope,n,TP,FP,FN,TN,OA,CI_lo,CI_hi,kappa,PA_water,UA_water,F1
+Consensus (both interpreters agree),90,23,16,3,48,78.9,69.4,86.0,0.553,88.5,59.0,0.708
+Interpreter 1 (field experience),118,44,16,9,49,78.8,70.6,85.2,0.577,83.0,73.3,0.779
+Interpreter 2,109,23,28,4,54,70.6,61.5,78.4,0.393,85.2,45.1,0.59
+Consensus - Chott Djerid,21,5,5,0,11,76.2,54.9,89.4,0.512,100.0,50.0,0.667
+Consensus - Chott Gharsa,23,3,7,0,13,69.6,49.1,84.4,0.326,100.0,30.0,0.462
+Consensus - Chott Melghigh,22,5,2,0,15,90.9,72.2,97.5,0.773,100.0,71.4,0.833
+Consensus - Chott Merouane,24,10,2,3,9,79.2,59.5,90.8,0.583,76.9,83.3,0.8
+Consensus - frequent stratum,28,20,2,2,4,85.7,68.5,94.3,0.576,90.9,90.9,0.909
+Consensus - seasonal stratum,24,3,12,1,8,45.8,27.9,64.9,0.071,75.0,20.0,0.316
+Consensus - rarely water stratum,38,0,2,0,36,94.7,82.7,98.5,0.0,,0.0,0.0

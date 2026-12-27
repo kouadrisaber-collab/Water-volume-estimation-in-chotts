@@ -1,0 +1,5 @@
+Chott,lag1_autocorrelation,p_naive,p_corrected,conclusion,theil_sen_km2_per_yr
+Djerid,0.47,0.0079,0.1487,No trend,
+Gharsa,0.67,0.0,0.0782,No trend,
+Melghigh,0.88,0.0,0.044,Decreasing,-1306.0
+Merouane,0.86,0.0,0.0399,Decreasing,-860.0

@@ -1,0 +1,5 @@
+Chott,catchment_km2,rainfall_mm_yr,mapped_area_km2,depth_lo_m,depth_hi_m,volume_lo_Mm3,volume_hi_Mm3,Li_conc_mgL,Li_lo_t,Li_hi_t,evaporative_lifetime_days
+Djerid,18704.1,88.6,459.7,0.0721,0.3604,33.1,165.7,44.1,731,10959,39
+Gharsa,16883.3,143.2,129.6,0.3731,1.8653,48.4,241.8,44.1,1066,15996,204
+Melghigh,28013.0,167.4,370.3,0.2533,1.2666,93.8,469.0,66.0,3096,46434,139
+Merouane,16289.4,71.3,410.3,0.0566,0.283,23.2,116.1,66.0,766,11495,31
