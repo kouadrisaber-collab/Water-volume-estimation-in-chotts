@@ -1,9 +1,0 @@
-# Analysis rectangles (WGS84). All four basins are analysed with Landsat-8 only in
-# the current version; the previous version used Sentinel-2 at Chott Djerid, which
-# confounded between-basin comparison with a change of sensor (Section 3.1).
-# The threshold below is applied to SCALED surface reflectance; see README.
-chott,country,sensor,mndwi_threshold,west,south,east,north
-Chott Melghigh,Algeria,Landsat-8,-0.10,5.825829,34.089807,6.996115,34.913205
-Chott Merouane,Algeria,Landsat-8,-0.10,5.927028,33.853596,6.500225,34.212210
-Chott Djerid,Tunisia,Landsat-8,-0.10,7.724641,33.290255,9.464564,34.065671
-Chott Gharsa,Tunisia,Landsat-8,-0.10,7.360559,33.915131,8.235854,34.258467
