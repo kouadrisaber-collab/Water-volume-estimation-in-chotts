@@ -1,0 +1,14 @@
+# Confusion matrix of the MNDWI classification against the 20 field points collected
+# in February 2024. SUPERSEDED as an accuracy assessment: those points were used to
+# SELECT the threshold, so they are not independent of the classifier, and 20 points
+# on the trafficable margins are not a probability sample. The accuracy reported in
+# the article (Table 3) comes from the 120-point stratified sample in this folder.
+# This file is retained only as the record of how the original threshold was chosen.
+# The threshold was selected on UNSCALED digital numbers; correcting the Collection-2
+# scaling displaces MNDWI by about -0.12, so this value is not on the same scale as
+# the threshold applied in the current version (Section 4.1).
+# Coordinates are withheld; they identify privately held parcels and are available
+# from the corresponding author.
+classified,reference_water,reference_non_water
+water,10,0
+non_water,0,10

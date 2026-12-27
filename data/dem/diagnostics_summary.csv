@@ -1,0 +1,5 @@
+chott,floor_roughness_SRTM_m,floor_roughness_GLO30_m,dem_difference_sd_m,null_depth_GLO30like_m,null_depth_SRTMlike_m,null_volume_pct_of_real,signed_depth_SRTM_m,signed_depth_GLO30_m
+Djerid,5.02,1.24,3.67,1.00,2.39,74,0.239,0.068
+Gharsa,3.22,1.39,2.28,0.99,2.39,,,
+Melghigh,2.94,1.25,2.23,0.99,2.39,118,-1.033,-0.151
+Merouane,3.41,1.95,2.44,0.99,2.39,131,-0.533,-0.008
