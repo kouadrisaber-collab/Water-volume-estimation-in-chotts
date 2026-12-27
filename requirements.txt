@@ -1,8 +1,0 @@
-# Analysis (scripts 04-08, run offline from the deposited data)
-numpy>=1.24
-pandas>=2.0
-scipy>=1.10
-pymannkendall>=1.4.3
-
-# Image processing and Earth Engine (scripts 01 and 03 only)
-earthengine-api>=0.1.380
