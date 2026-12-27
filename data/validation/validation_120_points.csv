@@ -1,0 +1,121 @@
+chott,point_id,stratum,validation_month,interpreter_1_SK,interpreter_2_ZN,consensus,mask_prediction,agreement
+Djerid,DJE-001,rarely water (GSW occurrence <5%),2021-06,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-002,rarely water (GSW occurrence <5%),2021-06,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-003,rarely water (GSW occurrence <5%),2023-02,unclear,unclear,,non-water,agree
+Djerid,DJE-004,rarely water (GSW occurrence <5%),2019-06,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-005,rarely water (GSW occurrence <5%),2019-02,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-006,rarely water (GSW occurrence <5%),2019-02,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-007,rarely water (GSW occurrence <5%),2021-02,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-008,rarely water (GSW occurrence <5%),2019-06,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-009,rarely water (GSW occurrence <5%),2023-06,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-010,rarely water (GSW occurrence <5%),2021-02,water,non-water,,non-water,disagree
+Djerid,DJE-011,seasonal (5-50%),2021-06,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-012,seasonal (5-50%),2019-02,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-013,seasonal (5-50%),2021-06,non-water,non-water,non-water,water,agree
+Djerid,DJE-014,seasonal (5-50%),2019-02,water,non-water,,non-water,disagree
+Djerid,DJE-015,seasonal (5-50%),2021-02,non-water,non-water,non-water,water,agree
+Djerid,DJE-016,seasonal (5-50%),2019-06,water,non-water,,non-water,disagree
+Djerid,DJE-017,seasonal (5-50%),2023-02,non-water,non-water,non-water,non-water,agree
+Djerid,DJE-018,seasonal (5-50%),2023-06,water,non-water,,non-water,disagree
+Djerid,DJE-019,seasonal (5-50%),2021-02,water,non-water,,non-water,disagree
+Djerid,DJE-020,seasonal (5-50%),2019-06,non-water,non-water,non-water,water,agree
+Djerid,DJE-021,frequent (>50%),2021-02,unclear,unclear,,non-water,agree
+Djerid,DJE-022,frequent (>50%),2023-06,water,non-water,,water,disagree
+Djerid,DJE-023,frequent (>50%),2021-06,water,unclear,,water,disagree
+Djerid,DJE-024,frequent (>50%),2019-06,water,water,water,water,agree
+Djerid,DJE-025,frequent (>50%),2019-06,non-water,non-water,non-water,water,agree
+Djerid,DJE-026,frequent (>50%),2019-02,water,water,water,water,agree
+Djerid,DJE-027,frequent (>50%),2019-02,water,water,water,water,agree
+Djerid,DJE-028,frequent (>50%),2023-02,water,water,water,water,agree
+Djerid,DJE-029,frequent (>50%),2021-02,water,water,water,water,agree
+Djerid,DJE-030,frequent (>50%),2021-06,non-water,non-water,non-water,water,agree
+Gharsa,GHA-031,rarely water (GSW occurrence <5%),2019-06,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-032,rarely water (GSW occurrence <5%),2019-02,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-033,rarely water (GSW occurrence <5%),2023-06,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-034,rarely water (GSW occurrence <5%),2021-02,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-035,rarely water (GSW occurrence <5%),2023-02,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-036,rarely water (GSW occurrence <5%),2019-06,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-037,rarely water (GSW occurrence <5%),2019-02,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-038,rarely water (GSW occurrence <5%),2021-06,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-039,rarely water (GSW occurrence <5%),2021-02,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-040,rarely water (GSW occurrence <5%),2021-06,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-041,seasonal (5-50%),2019-02,non-water,non-water,non-water,water,agree
+Gharsa,GHA-042,seasonal (5-50%),2023-06,non-water,non-water,non-water,water,agree
+Gharsa,GHA-043,seasonal (5-50%),2019-02,non-water,non-water,non-water,water,agree
+Gharsa,GHA-044,seasonal (5-50%),2019-06,non-water,non-water,non-water,water,agree
+Gharsa,GHA-045,seasonal (5-50%),2021-02,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-046,seasonal (5-50%),2021-02,non-water,non-water,non-water,water,agree
+Gharsa,GHA-047,seasonal (5-50%),2019-06,non-water,non-water,non-water,water,agree
+Gharsa,GHA-048,seasonal (5-50%),2023-02,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-049,seasonal (5-50%),2021-06,non-water,non-water,non-water,non-water,agree
+Gharsa,GHA-050,seasonal (5-50%),2021-06,non-water,non-water,non-water,water,agree
+Gharsa,GHA-051,frequent (>50%),2021-06,water,unclear,,water,disagree
+Gharsa,GHA-052,frequent (>50%),2019-06,water,water,water,water,agree
+Gharsa,GHA-053,frequent (>50%),2021-02,water,unclear,,water,disagree
+Gharsa,GHA-054,frequent (>50%),2019-02,water,water,water,water,agree
+Gharsa,GHA-055,frequent (>50%),2023-06,water,unclear,,water,disagree
+Gharsa,GHA-056,frequent (>50%),2019-06,water,unclear,,water,disagree
+Gharsa,GHA-057,frequent (>50%),2023-02,water,unclear,,water,disagree
+Gharsa,GHA-058,frequent (>50%),2021-02,water,water,water,water,agree
+Gharsa,GHA-059,frequent (>50%),2019-02,water,unclear,,water,disagree
+Gharsa,GHA-060,frequent (>50%),2021-06,water,unclear,,water,disagree
+Melghigh,MEL-061,rarely water (GSW occurrence <5%),2021-06,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-062,rarely water (GSW occurrence <5%),2023-02,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-063,rarely water (GSW occurrence <5%),2023-06,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-064,rarely water (GSW occurrence <5%),2021-06,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-065,rarely water (GSW occurrence <5%),2021-02,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-066,rarely water (GSW occurrence <5%),2019-06,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-067,rarely water (GSW occurrence <5%),2019-02,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-068,rarely water (GSW occurrence <5%),2021-02,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-069,rarely water (GSW occurrence <5%),2019-02,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-070,rarely water (GSW occurrence <5%),2019-06,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-071,seasonal (5-50%),2019-02,water,non-water,,water,disagree
+Melghigh,MEL-072,seasonal (5-50%),2021-06,water,non-water,,water,disagree
+Melghigh,MEL-073,seasonal (5-50%),2023-06,non-water,non-water,non-water,water,agree
+Melghigh,MEL-074,seasonal (5-50%),2019-02,water,non-water,,non-water,disagree
+Melghigh,MEL-075,seasonal (5-50%),2021-06,water,non-water,,water,disagree
+Melghigh,MEL-076,seasonal (5-50%),2021-02,water,non-water,,water,disagree
+Melghigh,MEL-077,seasonal (5-50%),2019-06,water,non-water,,water,disagree
+Melghigh,MEL-078,seasonal (5-50%),2019-06,water,non-water,,water,disagree
+Melghigh,MEL-079,seasonal (5-50%),2023-02,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-080,seasonal (5-50%),2021-02,non-water,non-water,non-water,water,agree
+Melghigh,MEL-081,frequent (>50%),2021-02,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-082,frequent (>50%),2019-02,water,water,water,water,agree
+Melghigh,MEL-083,frequent (>50%),2021-06,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-084,frequent (>50%),2019-06,water,water,water,water,agree
+Melghigh,MEL-085,frequent (>50%),2019-06,water,water,water,water,agree
+Melghigh,MEL-086,frequent (>50%),2023-06,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-087,frequent (>50%),2021-02,non-water,non-water,non-water,non-water,agree
+Melghigh,MEL-088,frequent (>50%),2019-02,water,water,water,water,agree
+Melghigh,MEL-089,frequent (>50%),2023-02,water,water,water,water,agree
+Melghigh,MEL-090,frequent (>50%),2021-06,non-water,water,,non-water,disagree
+Merouane,MER-091,rarely water (GSW occurrence <5%),2019-02,non-water,non-water,non-water,non-water,agree
+Merouane,MER-092,rarely water (GSW occurrence <5%),2019-06,non-water,non-water,non-water,non-water,agree
+Merouane,MER-093,rarely water (GSW occurrence <5%),2021-02,non-water,non-water,non-water,non-water,agree
+Merouane,MER-094,rarely water (GSW occurrence <5%),2021-06,non-water,non-water,non-water,non-water,agree
+Merouane,MER-095,rarely water (GSW occurrence <5%),2021-06,non-water,non-water,non-water,water,agree
+Merouane,MER-096,rarely water (GSW occurrence <5%),2021-02,non-water,non-water,non-water,non-water,agree
+Merouane,MER-097,rarely water (GSW occurrence <5%),2019-06,non-water,non-water,non-water,water,agree
+Merouane,MER-098,rarely water (GSW occurrence <5%),2023-06,non-water,non-water,non-water,non-water,agree
+Merouane,MER-099,rarely water (GSW occurrence <5%),2019-02,non-water,non-water,non-water,non-water,agree
+Merouane,MER-100,rarely water (GSW occurrence <5%),2023-02,non-water,non-water,non-water,non-water,agree
+Merouane,MER-101,seasonal (5-50%),2023-02,non-water,non-water,non-water,non-water,agree
+Merouane,MER-102,seasonal (5-50%),2021-02,water,water,water,water,agree
+Merouane,MER-103,seasonal (5-50%),2023-06,water,water,water,water,agree
+Merouane,MER-104,seasonal (5-50%),2021-06,water,non-water,,water,disagree
+Merouane,MER-105,seasonal (5-50%),2019-06,water,non-water,,water,disagree
+Merouane,MER-106,seasonal (5-50%),2019-02,water,water,water,non-water,agree
+Merouane,MER-107,seasonal (5-50%),2021-02,water,water,water,water,agree
+Merouane,MER-108,seasonal (5-50%),2019-06,water,non-water,,water,disagree
+Merouane,MER-109,seasonal (5-50%),2019-02,water,non-water,,water,disagree
+Merouane,MER-110,seasonal (5-50%),2021-06,water,non-water,,water,disagree
+Merouane,MER-111,frequent (>50%),2021-02,water,water,water,water,agree
+Merouane,MER-112,frequent (>50%),2019-06,water,water,water,water,agree
+Merouane,MER-113,frequent (>50%),2023-06,water,water,water,water,agree
+Merouane,MER-114,frequent (>50%),2019-02,water,water,water,non-water,agree
+Merouane,MER-115,frequent (>50%),2019-06,water,water,water,water,agree
+Merouane,MER-116,frequent (>50%),2021-06,water,water,water,water,agree
+Merouane,MER-117,frequent (>50%),2021-06,water,unclear,,water,disagree
+Merouane,MER-118,frequent (>50%),2023-02,water,water,water,water,agree
+Merouane,MER-119,frequent (>50%),2019-02,water,water,water,non-water,agree
+Merouane,MER-120,frequent (>50%),2021-02,water,water,water,water,agree
